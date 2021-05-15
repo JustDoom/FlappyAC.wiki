@@ -1,3 +1,5 @@
-GroundSpoof A: 
-- Possible one with stairs and water, I have no idea how to reproduce as only happened once. 
-- Pistons/Moving block false a lot, avoid these blocks
+GroundSpoof/Fly A: 
+- Rare false on pistons
+
+BadPackets B:
+- Just can happen if the player has a bad internet connection
