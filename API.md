@@ -1,6 +1,6 @@
 To start using the API please follow this guide
 
-Gradle:
+Gradle:  
 First add jitpack to your build.gradle
 ```
 allprojects {
@@ -18,7 +18,7 @@ dependencies {
 }
 ```
 
-Maven:
+Maven:  
 First add jitpack to your pom.xml
 ```
 <repositories>
