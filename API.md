@@ -39,3 +39,9 @@ Then add the dependency
 ```
 
 And your done!
+
+Events:
+Currently there are 3 events you can listen to and cancel
+- FlagEvent
+- PunishEvent
+- ViolationResetEvent
