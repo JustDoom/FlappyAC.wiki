@@ -14,7 +14,7 @@ allprojects {
 Then add the dependency
 ```
 dependencies {
-	implementation 'com.github.justdoom:flappyac:1.6.3-BETA'
+	implementation 'com.github.justdoom:flappyac:1.7.3-BETA'
 }
 ```
 
@@ -34,7 +34,7 @@ Then add the dependency
 <dependency>
 	<groupId>com.github.justdoom</groupId>
 	<artifactId>flappyac</artifactId>
-	<version>1.6.3-BETA</version>
+	<version>1.7.3-BETA</version>
 </dependency>
 ```
 
