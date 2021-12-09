@@ -20,7 +20,7 @@ dependencies {
 
 Maven:  
 First add jitpack to your pom.xml
-```maven
+```xml
 <repositories>
 	<repository>
 		<id>jitpack.io</id>
@@ -30,7 +30,7 @@ First add jitpack to your pom.xml
 ```
 
 Then add the dependency
-```maven
+```xml
 <dependency>
 	<groupId>com.github.justdoom</groupId>
 	<artifactId>flappyac</artifactId>
